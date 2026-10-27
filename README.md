@@ -8,7 +8,7 @@ Built with Electron. Window manipulation goes through the Win32 API (`SetWindowP
 
 ## Install
 
-Download `SnapMaster-Setup-1.0.0.exe` from the [Releases](https://github.com/alyaanj-ux/snapmaster/releases)
+Download `SnapMaster-Setup-1.1.0.exe` from the [Releases](https://github.com/alyaanj-ux/snapmaster/releases)
 page and run it.
 
 The installer is per-user, so it does not prompt for UAC, and it bundles the Electron
